@@ -1,0 +1,14 @@
+{
+  "name": "Adam Ouederni",
+  "niche": "Fitness & Lifestyle",
+  "followers": 640000,
+  "email": "adam@ouederni-creator.example",
+  "rateCard": {
+    "tiktok": 3000,
+    "reel": 4000,
+    "youtubeIntegration": 7500,
+    "story": 1000
+  },
+  "blockedCategories": ["crypto", "gambling", "weight-loss pills"],
+  "tonePreference": "Professional, friendly, concise"
+}

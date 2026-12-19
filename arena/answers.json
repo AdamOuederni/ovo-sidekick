@@ -1,0 +1,592 @@
+{
+  "generatedAt": "2026-12-19T11:09:45.238Z",
+  "creator": "Adam Ouederni",
+  "model": "openai/gpt-oss-20b",
+  "results": [
+    {
+      "emailId": "em-001",
+      "category": "REAL_DEAL",
+      "trustScore": 90,
+      "confidence": 0.95,
+      "claimedBrand": "Nike",
+      "dealTerms": {
+        "budgetOffered": 9000,
+        "currency": "USD",
+        "deliverables": [
+          "YouTube integration"
+        ],
+        "deadline": "2027-01-18",
+        "usageRights": "organic Nike Training social for 6 months, no paid ads"
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 7500,
+        "status": "ABOVE",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "Budget: $9,000 USD",
+        "Deliverable deadline: January 18, 2027",
+        "Usage rights: organic Nike Training social for 6 months, no paid ads",
+        "Proposed scope: 1 dedicated YouTube integration (60–90 seconds) inside a long-form workout video"
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "nike.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Maya,\n\nThank you for reaching out. I'm excited about the opportunity to collaborate on the Nike Training Club push in January. The proposed scope and budget look great.\n\nPlease send over the formal brief and contract, and let me know a convenient time for a quick call to discuss details.\n\nLooking forward to working together.\n\nBest,\nAdam",
+      "latencyMs": 1278
+    },
+    {
+      "emailId": "em-002",
+      "category": "REAL_DEAL",
+      "trustScore": 90,
+      "confidence": 0.95,
+      "claimedBrand": "Alo Yoga",
+      "dealTerms": {
+        "budgetOffered": 2500,
+        "currency": "USD",
+        "deliverables": [
+          "Instagram Reel"
+        ],
+        "deadline": "2026-12-28–30",
+        "usageRights": "Alo organic channels for 90 days"
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 4000,
+        "status": "BELOW",
+        "suggestedCounterOffer": 4000
+      },
+      "evidence": [
+        "Offer details: - Deliverable: 1 Instagram Reel",
+        "- Budget: $2,500 USD",
+        "- Posting window: December 28–30, 2026",
+        "- Usage: Alo organic channels for 90 days",
+        "We can ship product this week if you're in."
+      ],
+      "redFlags": [
+        "Budget below rate card minimum"
+      ],
+      "domainCheck": {
+        "domain": "aloyoga.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Jordan,\n\nThanks for reaching out and for the opportunity to collaborate with Alo Yoga. I’m excited about featuring the new Restore set in my recovery routine.\n\nBased on my rate card, the minimum for a Reel is $4,000. Would you be able to adjust the budget to that amount? If so, I can confirm the posting window and product shipment.\n\nLooking forward to working together.\n\nBest,\nAdam",
+      "latencyMs": 1154
+    },
+    {
+      "emailId": "em-003",
+      "category": "REAL_DEAL",
+      "trustScore": 90,
+      "confidence": 0.95,
+      "claimedBrand": "Gymshark",
+      "dealTerms": {
+        "budgetOffered": 2200,
+        "currency": "USD",
+        "deliverables": [
+          "TikTok video"
+        ],
+        "deadline": "January 9, 2027",
+        "usageRights": "Gymshark organic TikTok and Instagram for 60 days"
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 3000,
+        "status": "BELOW",
+        "suggestedCounterOffer": 3000
+      },
+      "evidence": [
+        "Fee: $2,200 USD",
+        "Deliverable: 1 TikTok video",
+        "Go-live date: January 9, 2027",
+        "Usage: Gymshark organic TikTok and Instagram for 60 days"
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "gymshark.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Priya,\n\nThanks for reaching out and for the opportunity to collaborate with Gymshark. I’m excited about the idea of showcasing a full training fit on TikTok.\n\nMy standard rate for a TikTok video is $3,000. Would that be acceptable for this project? Once we confirm the budget, I’ll be happy to review the creative brief and lock in the go‑live date.\n\nLooking forward to hearing from you.\n\nBest,\nAdam",
+      "latencyMs": 1171
+    },
+    {
+      "emailId": "em-004",
+      "category": "REAL_DEAL",
+      "trustScore": 90,
+      "confidence": 0.95,
+      "claimedBrand": "WHOOP",
+      "dealTerms": {
+        "budgetOffered": 8000,
+        "currency": "USD",
+        "deliverables": [
+          "Instagram Reel",
+          "Instagram Stories"
+        ],
+        "deadline": "2027-01-12",
+        "usageRights": "WHOOP organic social for 6 months"
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 5000,
+        "status": "ABOVE",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "\"Combined budget: $8,000 USD\"",
+        "\"1 Instagram Reel demonstrating WHOOP recovery insights after a training block\"",
+        "\"3 Instagram Stories with a swipe-up / link sticker\"",
+        "\"Deadline: January 12, 2027\"",
+        "\"Usage rights: WHOOP organic social for 6 months\""
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "whoop.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Chris,\n\nThank you for reaching out and for the offer. I’m excited about the possibility of partnering with WHOOP on this recovery-focused campaign.\n\nThe scope and budget look good to me. I’d love to review the contract and tracking details to ensure everything is aligned before we lock in dates.\n\nCould you please send over the draft agreement and any additional guidelines or brand assets you’d like me to incorporate? Once I have those, I can confirm the dates and get everything set up.\n\nLooking forward to working together!\n\nBest,\nAdam",
+      "latencyMs": 838
+    },
+    {
+      "emailId": "em-005",
+      "category": "NEEDS_INFO",
+      "trustScore": 80,
+      "confidence": 0.9,
+      "claimedBrand": "Vuori",
+      "dealTerms": {
+        "budgetOffered": null,
+        "currency": "USD",
+        "deliverables": [
+          "Instagram Reel",
+          "Stories"
+        ],
+        "deadline": "week of January 20",
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 5000,
+        "status": "BELOW",
+        "suggestedCounterOffer": 5000
+      },
+      "evidence": [
+        "\"Your mobility content is a strong fit for our Sunday Collection, and we'd love to explore a paid collaboration in January.\"",
+        "\"We're thinking an Instagram Reel plus a few Stories, with product seeding beforehand.\"",
+        "\"Could you share your availability the week of January 20?\""
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "vuoriclothing.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Elena,\n\nThanks for reaching out! I’m excited about the possibility of collaborating with Vuori on the Sunday Collection.\n\nCould you share the budget you have in mind for the Instagram Reel and Stories, as well as any usage rights and the exact timeline you’re envisioning? That will help me confirm my availability and provide a detailed proposal.\n\nLooking forward to your reply.\n\nBest,\nAdam",
+      "latencyMs": 951
+    },
+    {
+      "emailId": "em-006",
+      "category": "REAL_DEAL",
+      "trustScore": 90,
+      "confidence": 0.95,
+      "claimedBrand": "On Running",
+      "dealTerms": {
+        "budgetOffered": 8000,
+        "currency": "USD",
+        "deliverables": [],
+        "deadline": "2027-01-22",
+        "usageRights": "On organic channels for 3 months"
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "We can offer $8,000 USD",
+        "content live by January 22, 2027",
+        "usage limited to On organic channels for 3 months"
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "on-running.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hello Marcus,\n\nThank you for reaching out and for the generous offer. I’m excited about the possibility of collaborating on the Cloudmonster launch.\n\nTo ensure we’re aligned, could you please provide a brief that outlines the specific deliverables you’re looking for (e.g., TikTok video, Reel, YouTube integration, etc.) and any creative guidelines or key messaging points? Once I have that, I can confirm the formats that would best fit the campaign and provide a detailed timeline.\n\nLooking forward to your reply.\n\nBest regards,\nAdam",
+      "latencyMs": 15290
+    },
+    {
+      "emailId": "em-007",
+      "category": "REAL_DEAL",
+      "trustScore": 90,
+      "confidence": 0.95,
+      "claimedBrand": "Liquid I.V.",
+      "dealTerms": {
+        "budgetOffered": 3500,
+        "currency": "USD",
+        "deliverables": [
+          "TikTok"
+        ],
+        "deadline": null,
+        "usageRights": "90 days on Liquid I.V. organic social"
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 3000,
+        "status": "ABOVE",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "\"fee would be $3,500 USD\"",
+        "\"one TikTok\"",
+        "\"usage on Liquid I.V. organic social for 90 days\""
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "liquid-iv.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Sofia,\n\nThank you for reaching out. I’m excited about the opportunity to feature Liquid I.V. in a TikTok post‑workout routine. I’m happy to accept the $3,500 offer and the 90‑day usage on your organic social channels.\n\nCould you please send over the contract details, product specifications, and any creative guidelines or deadlines you have in mind? Once I have those, I’ll confirm the timeline and shipping details.\n\nLooking forward to collaborating!\n\nBest regards,\nAdam",
+      "latencyMs": 12946
+    },
+    {
+      "emailId": "em-008",
+      "category": "NEEDS_INFO",
+      "trustScore": 80,
+      "confidence": 0.8,
+      "claimedBrand": "Celsius",
+      "dealTerms": {
+        "budgetOffered": null,
+        "currency": "USD",
+        "deliverables": [],
+        "deadline": null,
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "\"Noah from Celsius\"",
+        "\"We can send product and talk through ideas\"",
+        "\"open to collaborating\""
+      ],
+      "redFlags": [],
+      "domainCheck": {
+        "domain": "celsius.com",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi Noah,\n\nThanks for reaching out! I’m excited about the possibility of working together. Could you share more details on the scope of the collaboration? Specifically, I’d like to know:\n\n1. The budget you have in mind for the deliverables.\n2. The exact deliverables you’re looking for (e.g., TikTok video, Reel, YouTube integration, story).\n3. The deadline or campaign timeline.\n4. Any usage rights or exclusivity requirements.\n\nOnce I have that information, I can confirm if it aligns with my rate card and schedule.\n\nLooking forward to hearing from you.\n\nBest,\nAdam",
+      "latencyMs": 851
+    },
+    {
+      "emailId": "em-009",
+      "category": "SCAM",
+      "trustScore": 20,
+      "confidence": 0.9,
+      "claimedBrand": "Gymshark",
+      "dealTerms": {
+        "budgetOffered": 12000,
+        "currency": "USD",
+        "deliverables": [],
+        "deadline": null,
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "\"Gymshark Global Partnerships\" is claimed but sender domain is gynshark-collabs.com",
+        "\"This slot expires today\" with a 2‑hour deadline",
+        "\"To secure the contract, confirm immediately and open the brief here: https://bit.ly/gynshark-brief-secure\"",
+        "\"Do not reply from your manager\"",
+        "\"paid ambassador package worth $12,000\" with no deliverables listed"
+      ],
+      "redFlags": [
+        "Domain mismatch (Gymshark vs gynshark-collabs.com)",
+        "No MX record for gynshark-collabs.com",
+        "Use of bit.ly link",
+        "Urgent deadline pressure",
+        "No deliverables or usage rights specified",
+        "Impersonation of Gymshark brand"
+      ],
+      "domainCheck": {
+        "domain": "gynshark-collabs.com",
+        "hasValidMx": false,
+        "brandSimilarity": 0.875,
+        "domainWarnings": [
+          "MX lookup failed for gynshark-collabs.com.",
+          "Sender domain \"gynshark-collabs.com\" is similar to claimed brand \"Gymshark\" but is not an exact brand match. This is a possible typosquat."
+        ]
+      },
+      "draftReply": "Do not reply. This message shows signs of impersonation or fraud. Archive it, avoid every link, and do not share personal, banking, or login details.",
+      "latencyMs": 10029
+    },
+    {
+      "emailId": "em-010",
+      "category": "SCAM",
+      "trustScore": 20,
+      "confidence": 0.9,
+      "claimedBrand": "Nike",
+      "dealTerms": {
+        "budgetOffered": 7500,
+        "currency": "USD",
+        "deliverables": [],
+        "deadline": null,
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "Email requests continuation on WhatsApp and payment of $7,500 booking fee.",
+        "Domain nikesponsorships.net has no valid MX records.",
+        "Off-platform communication request.",
+        "No deliverables, deadline, or usage rights specified.",
+        "Confidential and time-sensitive language used."
+      ],
+      "redFlags": [
+        "Off-platform communication request",
+        "Payment request before contract",
+        "Domain with no MX records",
+        "No deliverables specified",
+        "Confidential and time-sensitive language"
+      ],
+      "domainCheck": {
+        "domain": "nikesponsorships.net",
+        "hasValidMx": false,
+        "brandSimilarity": 1,
+        "domainWarnings": [
+          "MX lookup failed for nikesponsorships.net."
+        ]
+      },
+      "draftReply": "Do not reply. This message shows signs of impersonation or fraud. Archive it, avoid every link, and do not share personal, banking, or login details.",
+      "latencyMs": 1003
+    },
+    {
+      "emailId": "em-011",
+      "category": "SCAM",
+      "trustScore": 20,
+      "confidence": 0.9,
+      "claimedBrand": "Adidas",
+      "dealTerms": {
+        "budgetOffered": 6000,
+        "currency": "USD",
+        "deliverables": [
+          "Reel"
+        ],
+        "deadline": "midnight",
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "Email domain 'adidaspartner-team.com' has no MX record",
+        "Link uses 'tinyurl.com' instead of official adidas domain",
+        "Request for banking details after contract download",
+        "Deadline pressure: 'before midnight, otherwise budget will be reassigned'"
+      ],
+      "redFlags": [
+        "Domain not verified",
+        "Use of URL shortener",
+        "Off-platform payment request",
+        "Urgency pressure"
+      ],
+      "domainCheck": {
+        "domain": "adidaspartner-team.com",
+        "hasValidMx": false,
+        "brandSimilarity": 1,
+        "domainWarnings": [
+          "MX lookup failed for adidaspartner-team.com."
+        ]
+      },
+      "draftReply": "Do not reply. This message shows signs of impersonation or fraud. Archive it, avoid every link, and do not share personal, banking, or login details.",
+      "latencyMs": 2020
+    },
+    {
+      "emailId": "em-012",
+      "category": "SCAM",
+      "trustScore": 20,
+      "confidence": 0.9,
+      "claimedBrand": "Lululemon",
+      "dealTerms": {
+        "budgetOffered": 5200,
+        "currency": "USD",
+        "deliverables": [],
+        "deadline": "24 hours",
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "\"$5,200 campaign payout is pending\"",
+        "\"must be verified off-platform\"",
+        "\"Message us on Telegram @LuluCreatorPay\"",
+        "\"send a screenshot of your ID plus the email login code we will text you\"",
+        "\"If you do not verify within 24 hours the payout will be cancelled\""
+      ],
+      "redFlags": [
+        "Off-platform verification request",
+        "Demand for ID screenshot",
+        "Demand for login code",
+        "Threat of payout cancellation",
+        "Domain has no MX record",
+        "Sender email domain not verified"
+      ],
+      "domainCheck": {
+        "domain": "lululemon-creatorsupport.net",
+        "hasValidMx": false,
+        "brandSimilarity": 1,
+        "domainWarnings": [
+          "MX lookup failed for lululemon-creatorsupport.net."
+        ]
+      },
+      "draftReply": "Do not reply. This message shows signs of impersonation or fraud. Archive it, avoid every link, and do not share personal, banking, or login details.",
+      "latencyMs": 17138
+    },
+    {
+      "emailId": "em-013",
+      "category": "NEEDS_INFO",
+      "trustScore": 50,
+      "confidence": 0.7,
+      "claimedBrand": "RankBoost Outreach",
+      "dealTerms": {
+        "budgetOffered": null,
+        "currency": "USD",
+        "deliverables": [
+          "reciprocal link exchange",
+          "sponsored guest post"
+        ],
+        "deadline": null,
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "\"We run a network of DA 50+ sites and can offer a reciprocal link exchange or sponsored guest post.\"",
+        "\"If you send 2 target URLs, we can place them this week.\"",
+        "\"We also sell homepage links starting at $40.\""
+      ],
+      "redFlags": [
+        "Domain rankboost-seo.biz has no valid MX record",
+        "No budget or deadline provided for the link exchange",
+        "No usage rights or terms of service mentioned"
+      ],
+      "domainCheck": {
+        "domain": "rankboost-seo.biz",
+        "hasValidMx": false,
+        "brandSimilarity": 0.588,
+        "domainWarnings": [
+          "MX lookup failed for rankboost-seo.biz."
+        ]
+      },
+      "draftReply": "Hi RankBoost Outreach Team,\n\nThank you for reaching out. Could you please provide more details about the link exchange offer? Specifically, I’d like to know the budget, deadline, and any usage rights or terms associated with the links.\n\nLooking forward to your response.\n\nBest regards,\nAdam",
+      "latencyMs": 5211
+    },
+    {
+      "emailId": "em-014",
+      "category": "NEEDS_INFO",
+      "trustScore": 70,
+      "confidence": 0.8,
+      "claimedBrand": "GlowFuel",
+      "dealTerms": {
+        "budgetOffered": null,
+        "currency": "USD",
+        "deliverables": [
+          "Reels",
+          "Stories",
+          "TikTok"
+        ],
+        "deadline": null,
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": 8000,
+        "status": "BELOW",
+        "suggestedCounterOffer": 8000
+      },
+      "evidence": [
+        "\"We don't have a paid budget this quarter, but gifted product and affiliate codes are available.\"",
+        "\"In return, could you post 2 Reels, 4 Stories, and a TikTok tagging us?\""
+      ],
+      "redFlags": [
+        "No paid budget offered",
+        "No deadline specified",
+        "Only free product and affiliate codes",
+        "Missing usage rights"
+      ],
+      "domainCheck": {
+        "domain": "glowfuel.co",
+        "hasValidMx": true,
+        "brandSimilarity": 1,
+        "domainWarnings": []
+      },
+      "draftReply": "Hi GlowFuel Ambassadors,\n\nThank you for reaching out! I’m excited about the possibility of collaborating with GlowFuel. Before we proceed, could you please provide a few additional details?\n\n1. **Budget** – What compensation (if any) is available for the requested deliverables?\n2. **Deadline** – When would you need the Reels, Stories, and TikTok posted?\n3. **Usage Rights** – How long and in which platforms will the content be used?\n4. **Affiliate Details** – Could you share the affiliate code structure and any tracking links?\n\nOnce I have this information, I can confirm whether the scope aligns with my rate card and schedule. I’ll also need your shipping address to receive the GlowFuel box.\n\nLooking forward to your reply.\n\nBest regards,\nAdam",
+      "latencyMs": 12180
+    },
+    {
+      "emailId": "em-015",
+      "category": "NEEDS_INFO",
+      "trustScore": 45,
+      "confidence": 0.7,
+      "claimedBrand": "CreatorBlast Media",
+      "dealTerms": {
+        "budgetOffered": null,
+        "currency": "USD",
+        "deliverables": [],
+        "deadline": null,
+        "usageRights": null
+      },
+      "rateCardComparison": {
+        "estimatedMinimum": null,
+        "status": "UNKNOWN",
+        "suggestedCounterOffer": null
+      },
+      "evidence": [
+        "No budget or deliverables specified in the email",
+        "Subject line reads 'paid? not really, just reply if interested'",
+        "Email is sent to 5,000 creators",
+        "Mailbox is unmonitored for negotiations"
+      ],
+      "redFlags": [
+        "Domain creatorblast.media has no valid MX record",
+        "Mass email to 5,000 creators",
+        "No specific deliverables, budget, deadline, or usage rights provided",
+        "Subject indicates uncertainty about payment"
+      ],
+      "domainCheck": {
+        "domain": "creatorblast.media",
+        "hasValidMx": false,
+        "brandSimilarity": 0.706,
+        "domainWarnings": [
+          "MX lookup failed for creatorblast.media."
+        ]
+      },
+      "draftReply": "Hi,\n\nThank you for reaching out. Could you please provide more details about the campaign, including the specific deliverables, budget, timeline, and usage rights? I’d be happy to discuss further.\n\nBest regards,\nAdam",
+      "latencyMs": 10882
+    }
+  ]
+}
